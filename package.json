@@ -1,0 +1,17 @@
+{
+  "name": "aim-player-spotifymate-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone Playwright + Chromium HTTPS worker for AiM Player SpotifyMate MP3 resolution",
+  "scripts": {
+    "start": "node spotifymate-worker.mjs",
+    "install-browser": "npx playwright install chromium"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "dependencies": {
+    "playwright": "^1.50.0"
+  }
+}
